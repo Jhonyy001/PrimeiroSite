@@ -1,0 +1,39 @@
+body{
+    font-family:Arial;
+    margin:20px;
+}
+
+/* Cabeçalho */
+header{
+    background-color:#b71c1c;
+    color:white;
+    text-align:center;
+    padding:10px;
+}
+
+/* Nome do aluno */
+header p{
+    text-align:left;
+    color:white;
+}
+
+/* Títulos */
+h2{
+    color:#b71c1c;
+    font-weight:bold;
+}
+
+/* Parágrafos */
+p{
+    color:black;
+    font-weight:bold;
+}
+
+/* Rodapé */
+footer{
+    background-color:#b71c1c;
+    color:white;
+    text-align:center;
+    padding:10px;
+    margin-top:20px;
+}
